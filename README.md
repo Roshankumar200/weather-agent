@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Weather Agent Chat App
 
-## Getting Started
+This project is a simple chat interface built for the Frontend Engineer assignment.  
+It allows users to ask weather-related questions for any city and get real-time weather information.
 
-First, run the development server:
+---
 
+## Tech Stack
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
+- OpenWeather API
+- Deployed on Vercel
+
+---
+
+## Features
+- Chat-based UI for weather queries
+- User messages on the right, agent replies on the left
+- Auto scroll to latest message
+- Initial greeting from the agent
+- Loading and error handling
+- Works on mobile and desktop
+
+---
+
+## Live Demo
+https://weather-agent-beryl.vercel.app
+
+---
+
+## GitHub Repository
+https://github.com/Roshankumar200/weather-agent
+
+---
+
+## How It Works
+- User types a city name or weather question
+- App fetches weather data from API
+- Weather details are shown in chat format
+- If API fails, a proper error message is shown
+
+---
+
+## Known Limitations
+- Weather data depends on external API availability
+- Chat history is not stored after refresh
+
+---
+
+## Local Setup
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
